@@ -1,34 +1,3 @@
-The Verilog-AMS headers provided by Accelera (http://accellera.org/downloads/standards/v-ams) are non-free, hence incompatible with (L)GPL. 
-
-They do not allow for modification, only use and distribution. The latest copyright notice states:
-
-```
-// Copyright(c) 2009-2014 Accellera Systems Initiative Inc.
-// 1370 Trancas Street #163, Napa, CA 94558, USA.
-//
-// The material in constants.vams is an essential part of the Accellera Systems
-// Initiative ("Accellera") Verilog-AMS Language Standard. Verbatim copies of
-// the material in this Annex may be used and distributed without restriction.
-// All other uses require permission from Accellera IP Committee
-// (ipr-chair@lists.accellera.org).
-// All other rights reserved
-//
-// Version 2.4.0
-//
-```
-
-We cannot include these files on ADMS, and ADMS cannot/should not be included in Debian (probably in other distros as well).
-
-There are two alternatives:
- - Convince Accellera to change their copyright notice to allow the headers to be included in (L)GPL projects.
- - Implement headers from scratch (see clean room proposal below).
- - Provide a bare-bones header and ways to fetch the non-free ones from another package ([debian-legal idea](https://lists.debian.org/debian-legal/2015/01/msg00015.html))
-
-TODO: collect and sort details from previous discussions on this subject.
- - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=501264
- - https://lists.debian.org/debian-legal/2013/07/msg00042.html
- - https://lists.debian.org/debian-legal/2015/01/msg00011.html
- - http://sourceforge.net/p/mot-adms/patches/4/
 
 ## Clean room implementation
 
